@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bali 2026 — ThehumanINC</title>
+  <meta name="description" content="Kỷ niệm chuyến đi Bali 2026 của đại gia đình ThehumanINC">
+  <meta property="og:title" content="Bali 2026 — ThehumanINC">
+  <meta property="og:description" content="Kỷ niệm chuyến đi Bali 2026 cùng anh em ThehumanINC">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== HERO — Cinematic fullscreen slideshow ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-slideshow" id="hero-slideshow"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-tag fade-up">ThehumanINC · Company Trip</div>
+      <h1 class="fade-up fade-up-d1"><span class="gold">Bali</span> 2026</h1>
+      <p class="hero-sub fade-up fade-up-d2">
+        Những khoảnh khắc lung linh cùng đại gia đình THE — từ rừng xanh ATV đến biển xanh Nusa Penida 🌴
+      </p>
+      <div class="hero-stats fade-up fade-up-d3">
+        <div class="hero-stat">
+          <div class="hero-stat-val">5</div>
+          <div class="hero-stat-lbl">Ngày</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val">365+</div>
+          <div class="hero-stat-lbl">Khoảnh khắc</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-val">∞</div>
+          <div class="hero-stat-lbl">Kỷ niệm</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Cuộn xuống</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== STICKY NAV ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <span class="nav-brand">THE ✦ Bali</span>
+      <a href="#s-highlights" class="nav-link active" data-section="s-highlights">✨ Highlights</a>
+      <a href="#s-overview" class="nav-link" data-section="s-overview">Tổng quan</a>
+      <a href="#s-atv" class="nav-link" data-section="s-atv">ATV Adventure</a>
+      <a href="#s-pool" class="nav-link" data-section="s-pool">Pool Party</a>
+      <a href="#s-nusa" class="nav-link" data-section="s-nusa">Nusa Penida</a>
+      <a href="#s-home" class="nav-link" data-section="s-home">Về nhà</a>
+    </div>
+  </nav>
+
+  <!-- ===== SECTION: Highlights — hand-picked best moments ===== -->
+  <section class="section" id="s-highlights" data-key="highlights">
+    <div class="section-header">
+      <div class="section-num">✨</div>
+      <div class="section-info">
+        <div class="section-tag">🔥 Best of Bali 2026</div>
+        <h2 class="section-title">Khoảnh Khắc Nổi Bật</h2>
+        <p class="section-desc">Những khoảnh khắc đẹp nhất, ấn tượng nhất được chọn lọc từ chuyến đi</p>
+      </div>
+    </div>
+    <div class="gallery-mosaic" id="gal-highlights"></div>
+    <div class="load-more-wrap" id="lm-highlights" style="display:none">
+      <button class="load-more-btn" onclick="loadMore('highlights')">Xem thêm ↓</button>
+    </div>
+  </section>
+
+  <!-- ===== SECTION: Overview ===== -->
+  <section class="section" id="s-overview" data-key="root">
+    <div class="section-header">
+      <div class="section-num">01</div>
+      <div class="section-info">
+        <div class="section-tag">🏝️ Những ngày tại Bali</div>
+        <h2 class="section-title">Tổng quan chuyến đi</h2>
+        <p class="section-desc">Ảnh đẹp nhất từ toàn bộ chuyến đi của anh em</p>
+      </div>
+    </div>
+    <div class="gallery-mosaic" id="gal-root"></div>
+    <div class="load-more-wrap" id="lm-root" style="display:none">
+      <button class="load-more-btn" onclick="loadMore('root')">Xem thêm ↓</button>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO BANNER DIVIDER ===== -->
+  <div class="featured-banner" id="banner-1">
+    <video muted loop playsinline autoplay preload="metadata" id="banner-1-vid"></video>
+    <div class="banner-overlay"></div>
+  </div>
+
+  <!-- ===== SECTION: ATV ===== -->
+  <section class="section" id="s-atv" data-key="day2-atv">
+    <div class="section-header">
+      <div class="section-num">02</div>
+      <div class="section-info">
+        <div class="section-tag">🏍️ Day 2</div>
+        <h2 class="section-title">ATV Motor Adventure</h2>
+        <p class="section-desc">Phiêu lưu xuyên rừng, bùn lầy và tiếng cười</p>
+      </div>
+    </div>
+    <div class="gallery-mosaic" id="gal-day2-atv"></div>
+    <div class="load-more-wrap" id="lm-day2-atv" style="display:none">
+      <button class="load-more-btn" onclick="loadMore('day2-atv')">Xem thêm ↓</button>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO BANNER DIVIDER ===== -->
+  <div class="featured-banner" id="banner-2">
+    <video muted loop playsinline autoplay preload="metadata" id="banner-2-vid"></video>
+    <div class="banner-overlay"></div>
+  </div>
+
+  <!-- ===== SECTION: Pool Party ===== -->
+  <section class="section" id="s-pool" data-key="day2-pool">
+    <div class="section-header">
+      <div class="section-num">03</div>
+      <div class="section-info">
+        <div class="section-tag">🎉 Day 2</div>
+        <h2 class="section-title">Pool Party</h2>
+        <p class="section-desc">Chill bên bể bơi, bia lạnh và âm nhạc</p>
+      </div>
+    </div>
+    <div class="gallery-mosaic" id="gal-day2-pool"></div>
+  </section>
+
+  <!-- ===== VIDEO BANNER DIVIDER ===== -->
+  <div class="featured-banner" id="banner-3">
+    <video muted loop playsinline autoplay preload="metadata" id="banner-3-vid"></video>
+    <div class="banner-overlay"></div>
+  </div>
+
+  <!-- ===== SECTION: Nusa Penida ===== -->
+  <section class="section" id="s-nusa" data-key="day4-nusa">
+    <div class="section-header">
+      <div class="section-num">04</div>
+      <div class="section-info">
+        <div class="section-tag">🌊 Day 4</div>
+        <h2 class="section-title">Nusa Penida</h2>
+        <p class="section-desc">Hòn đảo thiên đường — biển xanh, vách đá và hoàng hôn</p>
+      </div>
+    </div>
+    <div class="gallery-mosaic" id="gal-day4-nusa"></div>
+    <div class="load-more-wrap" id="lm-day4-nusa" style="display:none">
+      <button class="load-more-btn" onclick="loadMore('day4-nusa')">Xem thêm ↓</button>
+    </div>
+  </section>
+
+  <!-- ===== SECTION: Day 5 ===== -->
+  <section class="section" id="s-home" data-key="day5-hanoi">
+    <div class="section-header">
+      <div class="section-num">05</div>
+      <div class="section-info">
+        <div class="section-tag">✈️ Day 5</div>
+        <h2 class="section-title">Bali → Hà Nội</h2>
+        <p class="section-desc">Chia tay đảo ngọc, mang kỷ niệm về nhà</p>
+      </div>
+    </div>
+    <div class="gallery-mosaic" id="gal-day5-hanoi"></div>
+    <div class="load-more-wrap" id="lm-day5-hanoi" style="display:none">
+      <button class="load-more-btn" onclick="loadMore('day5-hanoi')">Xem thêm ↓</button>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-emoji">🌴 ✦ 🤝 ✦ ❤️</div>
+    <div class="footer-logo">ThehumanINC × Bali 2026</div>
+    <p>Kỷ niệm đẹp, người thật, tình thật.</p>
+    <p style="margin-top:.75rem">
+      <a href="https://thehumaninc.com" target="_blank" style="color:var(--gold);font-size:.8rem">thehumaninc.com ↗</a>
+    </p>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lb-close" aria-label="Close">
+      <svg viewBox="0 0 24 24">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous">
+      <svg viewBox="0 0 24 24">
+        <polyline points="15 18 9 12 15 6" />
+      </svg>
+    </button>
+    <img class="lb-img" id="lb-img" src="" alt="">
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Next">
+      <svg viewBox="0 0 24 24">
+        <polyline points="9 18 15 12 9 6" />
+      </svg>
+    </button>
+    <div class="lb-counter" id="lb-counter"></div>
+  </div>
+
+  <script src="gallery-data.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

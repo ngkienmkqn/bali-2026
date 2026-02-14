@@ -1,0 +1,43 @@
+# ===== Original media (huge raw files) =====
+# Exclude all original MOV/MP4 in root and day folders
+*.MOV
+*.mov
+*.mp4
+*.MP4
+
+# BUT keep web-optimized videos (these are small, 1-12MB each)
+!videos_web/
+!videos_web/**
+
+# Exclude original JPG photos in root (hundreds of raw photos)
+# We only need thumbs/ for the website
+/20260*.jpg
+/IMG_*.jpg
+
+# Exclude day subfolders (raw media, not needed for website)
+Day 2 _ ATV motor/
+Day 2 _ Pool Party/
+Day 4 - Nusa Penida/
+Day 5 _ Bali - Ha Noi/
+
+# Newtelegram: keep JPGs (small, curated), exclude raw MOVs
+newtelegram/*.MOV
+newtelegram/*.mov
+
+# ===== Keep these (website assets) =====
+# !videos_web/**  (web-optimized videos — tracked)
+# !thumbs/**      (thumbnails — tracked)
+# !index.html
+# !style.css
+# !script.js
+# !gallery-data.js
+
+# ===== Build tools & dependencies =====
+node_modules/
+package-lock.json
+convert_heic.js
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+desktop.ini
